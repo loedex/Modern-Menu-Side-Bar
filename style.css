@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mainbox{
+    background-color:darkslategrey;
+    width: 100%;
+    height: 100vh;
+}
+.mainbox .sidebar-menu{
+    width: 280px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 6px black;
+    position: fixed;
+    left: -280px;
+    transition: left 0.5s ease-in-out;
+}
+.btnfirst {
+    position: fixed;
+    left: 20px;
+    color:white;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.sidebar-menu .menu{
+    width: 100%;
+    height: auto;
+}
+.sidebar-menu .logo{
+    /* width: 100%;
+    height: 10%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* box-shadow: 0 0 6px gray; */
+}
+.logo a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.sidebar-menu .menu{
+    margin-top: 10px;
+}
+.sidebar-menu .menu ul li{
+    width: 100%;
+    height: 50px;
+    list-style-type: none;
+    /* margin-top: 10px; */
+    padding-left: 50px;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s linear;
+}
+.sidebar-menu .menu ul li:hover{
+    background-color: white;
+    border-left: 3px solid black;
+}
+.sidebar-menu .menu ul li a{
+    text-decoration: none;
+    color: black;
+}
+.sidebar-menu .menu ul li i{
+    margin-right: 5px;
+}
+.sidebar-menu .socialmedia{
+    width:100%;
+    height: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sidebar-menu .socialmedia a{
+    margin-right: 10px;
+    color: black;
+    opacity: 0.5;
+}
+.sidebar-menu .socialmedia a:hover{
+   opacity: 1;
+   transition: all 0.3s linear;
+}
+input{
+    display: none;
+}
+.header{
+    display: flex;
+    width: 100%;
+    height: 10%;
+    box-shadow: 0 0 6px gray;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.btnfirst i, .btntwo i{
+    cursor: pointer;
+}
+.btntwo i{
+  opacity: 0;
+}
+#check:checked ~.sidebar-menu{
+    left: 0;
+}
+#check:checked ~.sidebar-menu .btnfirst{
+    opacity: 0;
+}
+#check:checked ~.sidebar-menu .btntwo i{
+    opacity: 1;
+}
+/* #check:not(:checked) ~.sidebar-menu .btntwo i{
+    opacity: 0;
+} */
+
